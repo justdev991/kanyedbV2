@@ -45,7 +45,7 @@ for (let i = 0; i < kanyeWest.lista.length; i++) {
     let link = document.createElement('a');
     link.href = kanyeWest.lista[i].link;
     link.classList.add('link');
-    link.target = '_blank';
+    link.target = '_self';
     link.rel = 'noopener noreferrer';
 
     let divCard = document.createElement('div');
